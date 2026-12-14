@@ -32,7 +32,7 @@ The main goal is to analyze business performance, identify sales trends, and pre
 
 ## 5. Dashboard Preview
 
-![Main Dashboard](Screenshots/Screenshot_main.png)
+![Main Dashboard](Sales-Analysis/Screenshots/Screenshot_main.png)
 
 ## 6. Project Files
 
